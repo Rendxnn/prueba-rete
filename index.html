@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pruebas - Vue 2.5.22</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <h1>Ultrabordados · Pruebas</h1>
+        <small>Vue 2.5.22 (CDN)</small>
+      </header>
+
+      <main class="content">
+        <hello-feature :initial-count="1"></hello-feature>
+        <rete-demo></rete-demo>
+      </main>
+    </div>
+
+    <!-- Vue 2.5.22 desde CDN para prototipado rápido -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.5.22/dist/vue.js"></script>
+
+    <!-- Rete.js v1 y plugins (UMD) -->
+    <script src="https://unpkg.com/rete@1.4.4/build/rete.min.js"></script>
+    <script src="https://unpkg.com/rete-connection-plugin@0.9.0/build/connection-plugin.min.js"></script>
+    <script src="https://unpkg.com/rete-vue-render-plugin@0.5.0/build/vue-render-plugin.min.js"></script>
+
+    <!-- Componentes y app -->
+    <script src="./src/components/HelloFeature.js"></script>
+    <script src="./src/components/ReteDemo.js"></script>
+    <script src="./src/main.js"></script>
+  </body>
+  </html>
